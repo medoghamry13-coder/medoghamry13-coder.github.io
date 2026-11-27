@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmed Ghamry | Low Current, BMS &amp; O&amp;M Engineer</title>
+<meta name="description" content="Ahmed Ghamry | Senior Low Current, BMS & O&M Engineer. Founder of Compu Plus. CCTV, security systems, networking, smart home, and O&M.">
+<style>
+  :root{
+    --bg:#0b1220;
+    --bg2:#0f1a2e;
+    --card:#131f38;
+    --card-border:#1e2f52;
+    --teal:#2dd4bf;
+    --teal-dim:#14b8a6;
+    --text:#e6edf7;
+    --muted:#9db0cc;
+    --chip:#16263f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.65;
+  }
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  a{color:var(--teal);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(11,18,32,.88);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--card-border);
+  }
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{font-weight:700;font-size:1.05rem;letter-spacing:.3px}
+  .brand span{color:var(--teal)}
+  .navlinks{display:flex;gap:22px;font-size:.92rem}
+  .navlinks a{color:var(--muted)}
+  .navlinks a:hover{color:var(--teal);text-decoration:none}
+  @media(max-width:720px){.navlinks{display:none}}
+
+  header.hero{
+    background:radial-gradient(1000px 500px at 80% -10%,rgba(45,212,191,.16),transparent 60%),
+               radial-gradient(800px 400px at 10% 110%,rgba(45,212,191,.08),transparent 60%),
+               var(--bg2);
+    border-bottom:1px solid var(--card-border);
+    padding:72px 0 60px;
+  }
+  .hero .wrap{display:flex;gap:44px;align-items:center;flex-wrap:wrap}
+  .avatar{
+    width:210px;height:210px;border-radius:26px;flex:0 0 auto;
+    border:3px solid var(--teal);
+    box-shadow:0 14px 44px rgba(45,212,191,.22);
+    object-fit:cover;
+  }
+  .hero-text{flex:1;min-width:290px}
+  .kicker{color:var(--teal);font-weight:600;letter-spacing:2px;text-transform:uppercase;font-size:.78rem;margin-bottom:8px}
+  h1{font-size:2.5rem;line-height:1.15;margin-bottom:4px}
+  .ar-name{color:var(--muted);font-size:1.15rem;margin-bottom:12px}
+  .title-line{font-size:1.18rem;color:var(--text);font-weight:600;margin-bottom:6px}
+  .loc{color:var(--muted);font-size:.95rem;margin-bottom:20px}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{
+    display:inline-block;padding:11px 20px;border-radius:10px;font-weight:600;font-size:.95rem;
+    border:1px solid var(--teal);color:var(--teal);transition:.15s;
+  }
+  .btn:hover{text-decoration:none;background:rgba(45,212,191,.1)}
+  .btn.solid{background:var(--teal);color:#062b27}
+  .btn.solid:hover{background:#5eead4}
+
+  section{padding:56px 0}
+  section:nth-of-type(even){background:var(--bg2)}
+  h2{font-size:1.65rem;margin-bottom:6px}
+  h2::after{content:"";display:block;width:56px;height:3px;background:var(--teal);border-radius:2px;margin-top:8px}
+  .sub{color:var(--muted);margin-bottom:30px;max-width:640px}
+
+  .grid{display:grid;gap:18px}
+  .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+  .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+  @media(max-width:860px){.grid.cols-3{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:600px){.grid.cols-2,.grid.cols-3{grid-template-columns:1fr}}
+  .card{
+    background:var(--card);border:1px solid var(--card-border);border-radius:14px;
+    padding:22px;transition:.15s;
+  }
+  .card:hover{border-color:var(--teal-dim);transform:translateY(-2px)}
+  .card h3{font-size:1.05rem;margin-bottom:6px;color:var(--text)}
+  .card .meta{color:var(--teal);font-size:.82rem;font-weight:600;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.93rem}
+  .card ul{color:var(--muted);font-size:.93rem;padding-left:18px}
+  .card ul li{margin-bottom:4px}
+
+  .timeline{position:relative;padding-left:26px;border-left:2px solid var(--card-border)}
+  .t-item{position:relative;padding-bottom:30px}
+  .t-item:last-child{padding-bottom:0}
+  .t-item::before{
+    content:"";position:absolute;left:-34px;top:6px;width:14px;height:14px;border-radius:50%;
+    background:var(--bg);border:3px solid var(--teal);
+  }
+  .t-date{color:var(--teal);font-size:.82rem;font-weight:700;letter-spacing:.5px}
+  .t-role{font-size:1.08rem;font-weight:700;margin:2px 0}
+  .t-org{color:var(--muted);font-size:.95rem;margin-bottom:6px}
+  .t-desc{color:var(--muted);font-size:.93rem}
+
+  .chips{display:flex;flex-wrap:wrap;gap:9px}
+  .chip{
+    background:var(--chip);border:1px solid var(--card-border);color:var(--text);
+    padding:6px 14px;border-radius:999px;font-size:.85rem;
+  }
+  .chip.teal{border-color:var(--teal-dim);color:var(--teal)}
+
+  .cp{
+    background:linear-gradient(135deg,rgba(45,212,191,.13),rgba(45,212,191,.03)),var(--card);
+    border:1px solid var(--teal-dim);border-radius:18px;padding:34px;
+  }
+  .cp .badge{
+    display:inline-block;background:var(--teal);color:#062b27;font-weight:700;font-size:.75rem;
+    padding:4px 12px;border-radius:999px;letter-spacing:1px;margin-bottom:12px;
+  }
+  .cp h3{font-size:1.4rem;margin-bottom:8px}
+  .cp p{color:var(--muted);max-width:640px;margin-bottom:18px}
+
+  .tag{
+    display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.6px;text-transform:uppercase;
+    padding:2px 9px;border-radius:999px;margin-left:8px;vertical-align:middle;
+  }
+  .tag.pub{background:rgba(45,212,191,.15);color:var(--teal);border:1px solid var(--teal-dim)}
+  .tag.priv{background:rgba(157,176,204,.12);color:var(--muted);border:1px solid var(--card-border)}
+  .lang{color:var(--muted);font-size:.8rem}
+
+  .social-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+  .soc{
+    display:inline-flex;align-items:center;gap:9px;padding:10px 18px;border-radius:12px;
+    background:var(--card);border:1px solid var(--card-border);color:var(--text);font-weight:600;font-size:.93rem;
+    transition:.15s;
+  }
+  .soc:hover{border-color:var(--teal);color:var(--teal);text-decoration:none}
+  .soc svg{width:18px;height:18px;fill:var(--teal)}
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+  .contact-card{
+    background:var(--card);border:1px solid var(--card-border);border-radius:14px;padding:20px;
+    text-align:center;
+  }
+  .contact-card .label{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+  .contact-card a{font-weight:600;font-size:.95rem;word-break:break-all}
+
+  footer{
+    border-top:1px solid var(--card-border);padding:26px 0;text-align:center;color:var(--muted);font-size:.85rem;
+    background:var(--bg2);
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand">Ahmed<span>Ghamry</span></div>
+    <div class="navlinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#compuplus">Compu Plus</a>
+      <a href="#projects">Projects</a>
+      <a href="#code">Code</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="avatar" src="avatar.png" alt="Ahmed Ghamry">
+    <div class="hero-text">
+      <div class="kicker">Low Current · BMS · O&amp;M</div>
+      <h1>Ahmed Ghamry</h1>
+      <div class="ar-name">أحمد غمري</div>
+      <div class="title-line">Senior Low Current, BMS &amp; O&amp;M Engineer</div>
+      <div class="loc">Ismailia, Egypt &nbsp;·&nbsp; Founder of Compu Plus</div>
+      <div class="cta-row">
+        <a class="btn solid" href="#contact">Get in touch</a>
+        <a class="btn" href="https://github.com/medoghamry13-coder" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/ahmed-ghamry-a364a2189/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p class="sub">
+      Engineer who owns the full life cycle of low-current systems: design, execution, and long-term
+      operation &amp; maintenance. I build security, networking and building-management systems that keep
+      working after handover, and I lead the teams that keep them running.
+    </p>
+    <div class="grid cols-3">
+      <div class="card">
+        <h3>Design → Execution → O&amp;M</h3>
+        <p>Shop drawings, installation supervision, testing &amp; commissioning, then preventive maintenance and fault diagnosis in live facilities.</p>
+      </div>
+      <div class="card">
+        <h3>Team leadership</h3>
+        <p>Leading a team of four technicians in daily O&amp;M operations, coordinating with site management and clients.</p>
+      </div>
+      <div class="card">
+        <h3>Growing into management</h3>
+        <p>Moving toward technical management and facility management. Currently learning: CCNP Enterprise and Fortinet NSE4.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="sub">Seven years across contracting, execution and operations.</p>
+    <div class="timeline">
+      <div class="t-item">
+        <div class="t-date">OCT 2026 - PRESENT</div>
+        <div class="t-role">Senior Low Current Engineer</div>
+        <div class="t-org">Musanada, an arm of Mustaqbal Misr Agency · International Medical Center</div>
+        <div class="t-desc">
+          Senior engineer for low-current systems O&amp;M at a major medical facility: BMS monitoring, security,
+          networking and life-safety systems. Leading a team of four technicians and supporting site management
+          in technical operations.
+        </div>
+      </div>
+      <div class="t-item">
+        <div class="t-date">2022 - PRESENT</div>
+        <div class="t-role">Founder &amp; Owner</div>
+        <div class="t-org">Compu Plus</div>
+        <div class="t-desc">
+          Founded and run my own company supplying, installing and maintaining CCTV, security systems,
+          networking and smart-home solutions, with a two-year equipment warranty.
+        </div>
+      </div>
+      <div class="t-item">
+        <div class="t-role" style="margin-top:2px">Low Current Engineer, Site Operations &amp; O&amp;M</div>
+        <div class="t-org">Smart Group (Smart Contracting) · pharmaceutical warehouse, Ministry of Health client</div>
+        <div class="t-desc">
+          Site operations and O&amp;M for CCTV, access control, PA, intercom, fire alarm, BMS monitoring,
+          DX units and generators, with team supervision.
+        </div>
+      </div>
+      <div class="t-item">
+        <div class="t-date">2022 - 2024</div>
+        <div class="t-role">Executive Engineer</div>
+        <div class="t-org">Megatronics</div>
+        <div class="t-desc">
+          Project execution, site supervision, shop drawings and commissioning for low-current projects.
+        </div>
+      </div>
+      <div class="t-item">
+        <div class="t-date">2019 - 2022</div>
+        <div class="t-role">Trainee → Technician → Engineer → Project Manager</div>
+        <div class="t-org">Al Madina Al Monawarah Computer</div>
+        <div class="t-desc">
+          Grew from trainee to project execution and management across computer, network and security installations.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="compuplus">
+  <div class="wrap">
+    <h2>My company</h2>
+    <p class="sub">Compu Plus, my own business, running since 2022.</p>
+    <div class="cp">
+      <div class="badge">COMPU PLUS</div>
+      <h3>Security, networking &amp; smart-home solutions</h3>
+      <p>
+        Supply, installation and maintenance of CCTV, security systems, structured networking and smart-home
+        solutions, plus computer sales &amp; maintenance and low-current subcontracting for contractors.
+        Every installation is backed by a two-year equipment warranty.
+      </p>
+      <div class="chips">
+        <span class="chip teal">CCTV</span>
+        <span class="chip teal">Access Control</span>
+        <span class="chip teal">Intrusion &amp; Fire Alarm</span>
+        <span class="chip teal">Networking</span>
+        <span class="chip teal">Smart Home</span>
+        <span class="chip teal">PBX &amp; Intercom</span>
+        <span class="chip teal">2-year warranty</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Selected projects</h2>
+    <p class="sub">Field work I'm proud of.</p>
+    <div class="grid cols-2">
+      <div class="card">
+        <h3>Multi-site security network</h3>
+        <div class="meta">118 cameras · 3 monitoring points</div>
+        <p>118 CCTV cameras across multiple sites with three monitoring points, static IP networking, 12 PCs, 5 printers, Grandstream PBX, access control, fire alarm and anti-theft systems.</p>
+      </div>
+      <div class="card">
+        <h3>Police road camera links</h3>
+        <div class="meta">Wireless P2P · ~3 km</div>
+        <p>Road-surveillance cameras connected over ~3 km point-to-point wireless links using Ubiquiti NanoStation.</p>
+      </div>
+      <div class="card">
+        <h3>Bank branch systems</h3>
+        <div class="meta">End-to-end · with training &amp; handover</div>
+        <p>CCTV, access control, PBX, intrusion alarm, motion detection, network infrastructure and fingerprint attendance, delivered with staff training and full handover.</p>
+      </div>
+      <div class="card">
+        <h3>Government, municipal &amp; smart home</h3>
+        <div class="meta">Public sector · residential</div>
+        <p>Government and municipal CCTV deployments, plus smart-home projects on Tuya and KNX with automated gates and fiber backbones.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="code">
+  <div class="wrap">
+    <h2>Tools I build</h2>
+    <p class="sub">I write code to make engineering work faster. Find it on <a href="https://github.com/medoghamry13-coder" target="_blank" rel="noopener">GitHub</a>.</p>
+    <div class="grid cols-3">
+      <div class="card">
+        <h3>automation-toolkit<span class="tag pub">public</span></h3>
+        <p>Open-source automation and low-current device management toolkit for smart systems.</p>
+        <p style="margin-top:10px"><a href="https://github.com/medoghamry13-coder/automation-toolkit" target="_blank" rel="noopener">View on GitHub →</a></p>
+      </div>
+      <div class="card">
+        <h3>om-fault-tracker<span class="tag priv">private</span></h3>
+        <p>O&amp;M fault tracker: structured templates for logging, diagnosing and following up equipment faults. <span class="lang">Python</span></p>
+      </div>
+      <div class="card">
+        <h3>compu-plus-quote<span class="tag priv">private</span></h3>
+        <p>Quotation PDF generator for Compu Plus: reads a job definition and produces a branded quotation for CCTV, security and networking work. <span class="lang">Python</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certs">
+  <div class="wrap">
+    <h2>Certifications &amp; platforms</h2>
+    <p class="sub">Certified, and fluent across the major vendors in the field.</p>
+    <div class="grid cols-2" style="margin-bottom:26px">
+      <div class="card">
+        <h3>Certifications</h3>
+        <ul>
+          <li>CCNA (Cisco Certified Network Associate)</li>
+          <li>Hikvision HCSA: 8 certifications: CCTV, Networking, VMS, Access Control, Video Intercom, Intrusion Alarm (HCSA-Installer valid until Oct 2027)</li>
+          <li>ICDL</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Education</h3>
+        <p>Bachelor of Engineering, Computers, Information &amp; Control Engineering<br>
+        Modern Academy for Engineering and Technology</p>
+      </div>
+    </div>
+    <div class="chips">
+      <span class="chip">Hikvision</span><span class="chip">Dahua</span><span class="chip">Uniview</span>
+      <span class="chip">Hanwha Wisenet</span><span class="chip">Axis</span><span class="chip">ZKTeco</span>
+      <span class="chip">RBH</span><span class="chip">Honeywell</span><span class="chip">Simplex</span>
+      <span class="chip">Siemens</span><span class="chip">Notifier</span><span class="chip">Johnson Controls BMS</span>
+      <span class="chip">Grandstream</span><span class="chip">NEC</span><span class="chip">Commax</span>
+      <span class="chip">Ubiquiti</span><span class="chip">Mimosa</span><span class="chip">FortiGate</span>
+      <span class="chip">Tuya</span><span class="chip">KNX</span><span class="chip">AutoCAD</span>
+      <span class="chip">Python</span><span class="chip">Linux</span>
+    </div>
+  </div>
+</section>
+
+<section id="beyond">
+  <div class="wrap">
+    <h2>Beyond engineering</h2>
+    <p class="sub">The person behind the panels.</p>
+    <div class="chips">
+      <span class="chip">Kung fu</span>
+      <span class="chip">DIY &amp; furniture builds</span>
+      <span class="chip">Home gardening</span>
+      <span class="chip">Cats</span>
+      <span class="chip">AI tools</span>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="sub">For engineering roles, O&amp;M work, or a Compu Plus quotation.</p>
+    <div class="social-row">
+      <a class="soc" href="https://www.linkedin.com/in/ahmed-ghamry-a364a2189/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>LinkedIn</a>
+      <a class="soc" href="https://github.com/medoghamry13-coder" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
+      <a class="soc" href="https://www.facebook.com/share/1E6gc7zzRQ/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07z"/></svg>Facebook</a>
+      <a class="soc" href="https://www.instagram.com/ghamry_bek" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg>Instagram</a>
+      <a class="soc" href="https://www.youtube.com/@ahmedghamry2423" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>YouTube</a>
+      <a class="soc" href="https://wa.me/201020190216" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.96L2 22l5.17-1.5A9.94 9.94 0 1 0 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.07.89.9-2.99-.2-.31a8.2 8.2 0 1 1 6.86 3.74zm4.5-6.15c-.25-.12-1.46-.72-1.68-.8-.23-.09-.4-.13-.56.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.33-2.9c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.43-.07-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.46-.6 1.66-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>WhatsApp</a>
+      <a class="soc" href="mailto:medoghamry13@gmail.com"><svg viewBox="0 0 24 24"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm10 8.7L3.2 6v13h17.6V6L12 12.7zM4.5 5.5h15L12 11 4.5 5.5z"/></svg>Email</a>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="label">Phone / WhatsApp</div>
+        <a href="https://wa.me/201020190216" target="_blank" rel="noopener">+20 102 019 0216</a>
+      </div>
+      <div class="contact-card">
+        <div class="label">Email</div>
+        <a href="mailto:medoghamry13@gmail.com">medoghamry13@gmail.com</a>
+      </div>
+      <div class="contact-card">
+        <div class="label">LinkedIn</div>
+        <a href="https://www.linkedin.com/in/ahmed-ghamry-a364a2189/" target="_blank" rel="noopener">ahmed-ghamry</a>
+      </div>
+      <div class="contact-card">
+        <div class="label">GitHub</div>
+        <a href="https://github.com/medoghamry13-coder" target="_blank" rel="noopener">medoghamry13-coder</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Ahmed Ghamry</div>
+</footer>
+
+</body>
+</html>
