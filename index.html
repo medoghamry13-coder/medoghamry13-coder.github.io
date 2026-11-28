@@ -158,13 +158,28 @@
   footer .mirrors{margin-top:6px;font-size:.8rem}
   footer .mirrors a{color:var(--teal);text-decoration:none}
   footer .mirrors a:hover{text-decoration:underline}
+
+  .langbtn{background:transparent;border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:5px 15px;font:inherit;font-weight:700;font-size:.85rem;cursor:pointer;transition:.15s}
+  .langbtn:hover{background:rgba(45,212,191,.12)}
+  nav .wrap{gap:14px}
+  .navlinks{margin-inline-start:auto;margin-inline-end:6px}
+  .contact-card a{direction:ltr;unicode-bidi:isolate;display:inline-block}
+  html[dir=rtl] body{font-family:'Segoe UI','Noto Sans Arabic',Tahoma,system-ui,-apple-system,Arial,sans-serif;line-height:1.85}
+  html[dir=rtl] .kicker{letter-spacing:0}
+  html[dir=rtl] .t-date,html[dir=rtl] .tag,html[dir=rtl] .contact-card .label,html[dir=rtl] .cp .badge{letter-spacing:0}
+  html[dir=rtl] .tag{margin-left:0;margin-right:8px}
+  html[dir=rtl] .card ul{padding-left:0;padding-right:18px}
+  html[dir=rtl] .timeline{padding-left:0;padding-right:26px;border-left:0;border-right:2px solid var(--card-border)}
+  html[dir=rtl] .t-item::before{left:auto;right:-34px}
+  html[dir=rtl] .card.feat .ar{display:none}
+  html[dir=rtl] .sub,html[dir=rtl] .cp p{max-width:none}
 </style>
 </head>
 <body>
 
 <nav>
   <div class="wrap">
-    <div class="brand">Ahmed<span>Ghamry</span></div>
+    <div class="brand" dir="ltr">Ahmed<span>Ghamry</span></div>
     <div class="navlinks">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
@@ -173,6 +188,7 @@
       <a href="#code">Code</a>
       <a href="#contact">Contact</a>
     </div>
+    <button id="langbtn" class="langbtn" type="button" aria-label="Switch language / تغيير اللغة">عربي</button>
   </div>
 </nav>
 
@@ -441,5 +457,42 @@
   </div>
 </footer>
 
+<script>
+(function(){
+  var AR={"Ahmed Ghamry | Low Current, BMS & O&M Engineer": "أحمد غمري | مهندس Low Current وBMS وO&M", "About": "نبذة عني", "Experience": "الخبرات", "Projects": "المشاريع", "Code": "أدواتي", "Contact": "تواصل", "Senior Low Current, BMS & O&M Engineer": "مهندس أول Low Current وBMS وO&M", "Ismailia, Egypt · Founder of Compu Plus": "الإسماعيلية، مصر · مؤسس Compu Plus", "Get in touch": "تواصل معي", "Engineer who owns the full life cycle of low-current systems: design, execution, and long-term operation & maintenance. I build security, networking and building-management systems that keep working after handover, and I lead the teams that keep them running.": "أتولى أنظمة Low Current على مدار دورة حياتها كاملة: من التصميم والتنفيذ إلى التشغيل والصيانة طويلة المدى. أبني أنظمة أمن وشبكات وإدارة مبانٍ تواصل العمل بكفاءة بعد التسليم، وأقود الفرق التي تتولى تشغيلها.", "Design → Execution → O&M": "التصميم والتنفيذ والتشغيل (O&M)", "Shop drawings, installation supervision, testing & commissioning, then preventive maintenance and fault diagnosis in live facilities.": "رسومات تنفيذية (Shop Drawings)، والإشراف على التركيب، والاختبار والتشغيل التجريبي (Testing & Commissioning)، ثم الصيانة الوقائية وتشخيص الأعطال في منشآت قائمة وتعمل فعليًا.", "Team leadership": "قيادة الفريق", "Leading a team of four technicians in daily O&M operations, coordinating with site management and clients.": "أقود فريقًا من أربعة فنيين في أعمال التشغيل والصيانة (O&M) اليومية، وأنسّق مع إدارة الموقع والعملاء.", "Growing into management": "التوجه نحو الإدارة", "Moving toward technical management and facility management. Currently learning: CCNP Enterprise and Fortinet NSE4.": "أتجه نحو الإدارة الفنية وإدارة المرافق (Facility Management)، وأدرس حاليًا CCNP Enterprise وFortinet NSE4.", "Seven years across contracting, execution and operations.": "سبع سنوات من الخبرة في المقاولات والتنفيذ والتشغيل.", "OCT 2026 - PRESENT": "أكتوبر 2026 - الآن", "Senior Low Current Engineer": "مهندس أول Low Current", "Musanada, an arm of Mustaqbal Misr Agency · International Medical Center": "مساندة، التابعة لجهاز مستقبل مصر · المركز الطبي العالمي", "Senior engineer for low-current systems O&M at a major medical facility: BMS monitoring, security, networking and life-safety systems. Leading a team of four technicians and supporting site management in technical operations.": "مهندس أول لتشغيل وصيانة أنظمة Low Current في منشأة طبية كبرى، تشمل مراقبة BMS وأنظمة الأمن والشبكات وأنظمة السلامة (Life Safety). أقود فريقًا من أربعة فنيين وأدعم إدارة الموقع في العمليات الفنية.", "2022 - PRESENT": "2022 - الآن", "Founder & Owner": "مؤسس ومالك", "Founded and run my own company supplying, installing and maintaining CCTV, security systems, networking and smart-home solutions, with a two-year equipment warranty.": "أسّست وأدير شركتي الخاصة لتوريد وتركيب وصيانة CCTV وأنظمة الأمن والشبكات وحلول المنزل الذكي، مع ضمان سنتين على المعدات.", "Low Current Engineer, Site Operations & O&M": "مهندس Low Current: تشغيل المواقع وO&M", "Smart Group (Smart Contracting) · pharmaceutical warehouse, Ministry of Health client": "مخزن أدوية، العميل: وزارة الصحة · Smart Group (Smart Contracting)", "Site operations and O&M for CCTV, access control, PA, intercom, fire alarm, BMS monitoring, DX units and generators, with team supervision.": "تشغيل المواقع وصيانة أنظمة CCTV والتحكم في الدخول (Access Control) والنداء العام (PA) والإنتركم وإنذار الحريق، ومراقبة BMS، ووحدات DX، والمولدات، مع الإشراف على الفريق.", "Executive Engineer": "مهندس تنفيذ", "Project execution, site supervision, shop drawings and commissioning for low-current projects.": "تنفيذ المشاريع والإشراف على الموقع وإعداد الرسومات التنفيذية (Shop Drawings) والتشغيل التجريبي لمشاريع Low Current.", "Trainee → Technician → Engineer → Project Manager": "متدرب ← فني ← مهندس ← مدير مشروع", "Grew from trainee to project execution and management across computer, network and security installations.": "بدأت متدربًا وتدرجت حتى تنفيذ وإدارة المشاريع في تركيبات الكمبيوتر والشبكات وأنظمة الأمن.", "My company": "شركتي", "Compu Plus, my own business, running since 2022.": "Compu Plus، شركتي الخاصة، تعمل منذ 2022.", "Security, networking & smart-home solutions": "حلول الأمن والشبكات والمنزل الذكي", "Supply, installation and maintenance of CCTV, security systems, structured networking and smart-home solutions, plus computer sales & maintenance and low-current subcontracting for contractors. Every installation is backed by a two-year equipment warranty.": "توريد وتركيب وصيانة CCTV وأنظمة الأمن وشبكات البيانات وحلول المنزل الذكي، إلى جانب بيع وصيانة أجهزة الكمبيوتر وتنفيذ أعمال Low Current من الباطن لصالح شركات المقاولات. وكل تركيب مدعوم بضمان سنتين على المعدات.", "Access Control": "التحكم في الدخول", "Intrusion & Fire Alarm": "إنذار السرقة والحريق", "Networking": "الشبكات", "Smart Home": "المنزل الذكي", "PBX & Intercom": "PBX والإنتركم", "2-year warranty": "ضمان سنتين", "Selected projects": "أبرز المشاريع", "Field work I'm proud of.": "أعمال ميدانية أعتز بها.", "Multi-site security network": "شبكة أمنية متعددة المواقع", "118 cameras · 3 monitoring points": "118 كاميرا · 3 نقاط مراقبة", "118 CCTV cameras across multiple sites with three monitoring points, static IP networking, 12 PCs, 5 printers, Grandstream PBX, access control, fire alarm and anti-theft systems.": "118 كاميرا CCTV موزعة على عدة مواقع بثلاث نقاط مراقبة، وشبكة بعناوين IP ثابتة، و12 جهاز كمبيوتر، و5 طابعات، وسنترال Grandstream PBX، وأنظمة التحكم في الدخول وإنذار الحريق ومنع السرقة.", "Police road camera links": "وصلات لاسلكية لكاميرات طرق الشرطة", "Wireless P2P · ~3 km": "لاسلكي P2P · حوالي 3 كم", "Road-surveillance cameras connected over ~3 km point-to-point wireless links using Ubiquiti NanoStation.": "كاميرات مراقبة طرق متصلة عبر وصلات لاسلكية نقطة لنقطة (P2P) بطول حوالي 3 كم باستخدام أجهزة Ubiquiti NanoStation.", "Bank branch systems": "أنظمة فروع البنوك", "End-to-end · with training & handover": "تنفيذ متكامل · مع التدريب والتسليم", "CCTV, access control, PBX, intrusion alarm, motion detection, network infrastructure and fingerprint attendance, delivered with staff training and full handover.": "CCTV والتحكم في الدخول وPBX وإنذار السرقة وكشف الحركة والبنية التحتية للشبكة وبصمة الحضور والانصراف، مع تدريب العاملين والتسليم الكامل.", "Government, municipal & smart home": "مشاريع حكومية ومحلية ومنازل ذكية", "Public sector · residential": "القطاع الحكومي · سكني", "Government and municipal CCTV deployments, plus smart-home projects on Tuya and KNX with automated gates and fiber backbones.": "تركيبات CCTV لجهات حكومية ومحلية، ومشاريع منزل ذكي على Tuya وKNX تشمل بوابات آلية وخطوط ألياف ضوئية رئيسية (Fiber Backbone).", "Tools I build": "أدوات أطوّرها", "I write code to make engineering work faster. Find it on": "أكتب أكوادًا لتسريع العمل الهندسي. تجدها على", "public": "عام", "private": "خاص", "CCTV storage & bandwidth calculator": "حاسبة تخزين وBandwidth لكاميرات المراقبة", "· MIT, open source": "· ترخيص MIT، مفتوحة المصدر", "Works out how much storage and network bandwidth a camera system needs, or how many days a set of drives will record. Mode toggle for both directions, field-calibrated bitrates plus Dahua, Hikvision and Uniview profiles, RAID 1/5/6/10 with usable capacity, and 20% headroom on disk sizing. Runs offline and installs to the home screen as an app.": "تحسب حجم التخزين وعرض النطاق (Bandwidth) المطلوبين لأي نظام كاميرات، أو عدد أيام التسجيل التي تكفيها مجموعة هاردات. تعمل في الاتجاهين بتبديل الوضع، وتعتمد على معدلات بت (Bitrate) مضبوطة ميدانيًا مع ملفات جاهزة لـ Dahua وHikvision وUniview، وتدعم RAID 1/5/6/10 مع حساب السعة الصافية، وتضيف هامش أمان 20% عند حساب سعة الهارد. تعمل بدون إنترنت، ويمكن تثبيتها على الشاشة الرئيسية كتطبيق.", "Open the calculator →": "افتح الحاسبة ←", "Source on GitHub": "الكود المصدري على GitHub", "Android app": "تطبيق Android", "Open-source automation and low-current device management toolkit for smart systems.": "أدوات مفتوحة المصدر للأتمتة وإدارة أجهزة Low Current في الأنظمة الذكية.", "View on GitHub →": "افتح على GitHub ←", "O&M fault tracker: structured templates for logging, diagnosing and following up equipment faults.": "متتبع أعطال O&M: قوالب منظمة لتسجيل أعطال المعدات وتشخيصها ومتابعتها.", "Quotation PDF generator for Compu Plus: reads a job definition and produces a branded quotation for CCTV, security and networking work.": "مولّد عروض أسعار بصيغة PDF لشركة Compu Plus. يقرأ بيانات المشروع ويصدر عرض سعر بهوية الشركة لأعمال CCTV والأمن والشبكات.", "Certifications & platforms": "الشهادات والمنصات", "Certified, and fluent across the major vendors in the field.": "حاصل على شهادات معتمدة، وخبرة عملية مع أهم الشركات المصنّعة في المجال.", "Certifications": "الشهادات", "Hikvision HCSA: 8 certifications: CCTV, Networking, VMS, Access Control, Video Intercom, Intrusion Alarm (HCSA-Installer valid until Oct 2027)": "8 شهادات Hikvision HCSA في: CCTV، الشبكات، VMS، التحكم في الدخول، إنتركم الفيديو، إنذار السرقة. شهادة HCSA-Installer سارية حتى أكتوبر 2027", "Education": "التعليم", "Bachelor of Engineering, Computers, Information & Control Engineering": "بكالوريوس الهندسة، هندسة الحاسبات والمعلومات والتحكم", "Modern Academy for Engineering and Technology": "الأكاديمية الحديثة للهندسة والتكنولوجيا", "Beyond engineering": "خارج نطاق الهندسة", "The person behind the panels.": "الإنسان وراء لوحات التحكم.", "Kung fu": "كونغ فو", "DIY & furniture builds": "أعمال DIY وتصنيع الأثاث", "Home gardening": "زراعة الحدائق المنزلية", "Cats": "القطط", "AI tools": "أدوات الذكاء الاصطناعي", "For engineering roles, O&M work, or a Compu Plus quotation.": "للتوظيف في المجال الهندسي، أو أعمال التشغيل والصيانة (O&M)، أو للحصول على عرض سعر من Compu Plus.", "Email": "البريد الإلكتروني", "Phone / WhatsApp": "الهاتف / واتساب", "© 2026 Ahmed Ghamry": "© 2026 أحمد غمري", "Also at:": "متاح أيضًا على:"};
+  var META_AR="أحمد غمري | مهندس أول Low Current وBMS وO&M. مؤسس Compu Plus. كاميرات المراقبة وأنظمة الأمن والشبكات والمنزل الذكي والتشغيل والصيانة.";
+  var EN_TITLE=document.title, metaEl=document.querySelector('meta[name="description"]');
+  var EN_META=metaEl?metaEl.getAttribute('content'):'';
+  var nodes=[];
+  var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null);
+  var n;
+  while((n=w.nextNode())){
+    if(n.parentNode&&/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))continue;
+    var key=n.nodeValue.replace(/\s+/g,' ').trim();
+    if(key&&Object.prototype.hasOwnProperty.call(AR,key)){nodes.push({n:n,orig:n.nodeValue,key:key});}
+  }
+  var btn=document.getElementById('langbtn');
+  function apply(lang){
+    var ar=lang==='ar';
+    document.documentElement.lang=ar?'ar':'en';
+    document.documentElement.dir=ar?'rtl':'ltr';
+    nodes.forEach(function(o){
+      if(ar){
+        var m=o.orig.match(/^(\s*)[\s\S]*?(\s*)$/);
+        o.n.nodeValue=(m?m[1]:'')+AR[o.key]+(m?m[2]:'');
+      }else{o.n.nodeValue=o.orig;}
+    });
+    document.title=ar?AR['Ahmed Ghamry | Low Current, BMS & O&M Engineer']:EN_TITLE;
+    if(metaEl)metaEl.setAttribute('content',ar?META_AR:EN_META);
+    btn.textContent=ar?'EN':'عربي';
+    try{localStorage.setItem('lang',lang);}catch(e){}
+  }
+  var q=(location.search.match(/[?&]lang=(ar|en)/)||[])[1];
+  var saved=null;try{saved=localStorage.getItem('lang');}catch(e){}
+  var cur=q||saved||'en';
+  btn.addEventListener('click',function(){cur=(cur==='ar')?'en':'ar';apply(cur);});
+  if(cur==='ar')apply('ar');
+})();
+</script>
 </body>
 </html>
