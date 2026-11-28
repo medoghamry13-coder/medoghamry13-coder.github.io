@@ -131,6 +131,9 @@
   .tag.pub{background:rgba(45,212,191,.15);color:var(--teal);border:1px solid var(--teal-dim)}
   .tag.priv{background:rgba(157,176,204,.12);color:var(--muted);border:1px solid var(--card-border)}
   .lang{color:var(--muted);font-size:.8rem}
+  .card.feat{grid-column:1/-1;border-color:var(--teal-dim);background:linear-gradient(135deg,rgba(45,212,191,.10),rgba(45,212,191,.02)),var(--card)}
+  .card.feat p{max-width:760px}
+  .card.feat .ar{font-size:.92rem;margin-top:10px;text-align:left}
 
   .social-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
   .soc{
@@ -327,6 +330,13 @@
     <h2>Tools I build</h2>
     <p class="sub">I write code to make engineering work faster. Find it on <a href="https://github.com/medoghamry13-coder" target="_blank" rel="noopener">GitHub</a>.</p>
     <div class="grid cols-3">
+      <div class="card feat">
+        <h3>cctv-calc<span class="tag pub">public</span></h3>
+        <div class="meta">CCTV storage &amp; bandwidth calculator <span style="white-space:nowrap">&middot; MIT, open source</span></div>
+        <p>Works out how much storage and network bandwidth a camera system needs, or how many days a set of drives will record. Mode toggle for both directions, field-calibrated bitrates plus Dahua, Hikvision and Uniview profiles, RAID 1/5/6/10 with usable capacity, and 20% headroom on disk sizing. Runs offline and installs to the home screen as an app.</p>
+        <p class="ar" dir="rtl" lang="ar">حاسبة تخزين وباندويث لكاميرات المراقبة: تحسب المساحة المطلوبة، أو عدد أيام التسجيل لهارداتك. مفتوحة المصدر ومجانية.</p>
+        <p style="margin-top:12px"><a href="https://medoghamry13-coder.github.io/cctv-calc/" target="_blank" rel="noopener">Open the calculator &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/medoghamry13-coder/cctv-calc" target="_blank" rel="noopener">Source on GitHub</a> &nbsp;&middot;&nbsp; <a href="https://github.com/medoghamry13-coder/cctv-calc/releases/latest" target="_blank" rel="noopener">Android app</a></p>
+      </div>
       <div class="card">
         <h3>automation-toolkit<span class="tag pub">public</span></h3>
         <p>Open-source automation and low-current device management toolkit for smart systems.</p>
